@@ -1,6 +1,4 @@
 
->php基础&实现 
-
 1. 写一个邮箱验证(后缀@xiaoxinyong.com)【正则表达式】 
 ```
    $rule = "/^[0-9a-zA-Z]+@xiaoxinyong.com$/i";   
