@@ -2,6 +2,10 @@
 >php基础&实现 
 
 1. 写一个邮箱验证(后缀@xiaoxinyong.com)【正则表达式】 
+```
+   $rule = "/^[0-9a-zA-Z]+@xiaoxinyong.com$/i";   
+   preg_match($rule,$email) 
+```
 2. 输出N天以前的日期
 3. 实现中文字符串截取的方法
 4. php获取客户端和服务端ip
