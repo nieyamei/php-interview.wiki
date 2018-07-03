@@ -7,8 +7,23 @@
    preg_match($rule,$email) 
 ```
 2. 输出N天以前的日期
+```
+   echo date('Y-m-d',strtotime('-N day'));
+```
 3. 实现中文字符串截取的方法
+```
+  header("Content-type: text/html; charset=utf-8");
+  echo mb_substr('rrr我爱中国',1,3,'utf-8');
+```
 4. php获取客户端和服务端ip
+```
+获取客户端ip
+  echo $_SERVER['REMOTE_ADDR'];
+  echo getenv('REMOTE_ADDR');
+获取服务端ip
+
+
+```
 5. php获取外部变量的方法
 6. php数组排序的函数、以及区别
 7. 检测一个变量是否设置值？是否为空？
