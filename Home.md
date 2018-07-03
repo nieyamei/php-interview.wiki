@@ -60,7 +60,9 @@
 rsort()、arsort()、krsort()这些函数加 'r' 表示降序排序
 ```
 7. 检测一个变量是否设置值？是否为空？
+```
   isset() empty()
+```
 8. 用什么方法获取指定网址的内容
 ```
   $url = "http://www.baidu.com"; 
