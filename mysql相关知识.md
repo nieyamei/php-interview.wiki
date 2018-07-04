@@ -13,6 +13,7 @@
   inner join(等值连接) 只返回两个表中联结字段相等的行
 ```
 3. mysql 索引相关问题
+  [mysql索引原理以及慢查询优化](**https://tech.meituan.com/mysql-index.html**)
 ```
   [mysql索引原理以及慢查询优化](**https://tech.meituan.com/mysql-index.html**)
   索引最重要的特性：索引的最左匹配特性
