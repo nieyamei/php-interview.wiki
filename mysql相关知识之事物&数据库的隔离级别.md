@@ -41,3 +41,9 @@ A给B转账1000元。开启事务，还没提交。 此时B查看自己余额多
 ### Serializable 序列化
 Serializable 是最高的事务隔离级别，在该级别下，事务串行化顺序执行，可以避免脏读、不可重复读与幻读。但是这种事务隔离级别效率低下，比较耗数据库性能，一般不使用。
 序列化就是将并行的操作。改成顺序执行。
+## mysql锁
+### 共享锁与排他锁
+([mysql共享锁排它锁](https://www.cnblogs.com/sivkun/p/7518540.html))
+### 乐观锁和悲观锁
+### 死锁
+[mysql死锁](https://www.cnblogs.com/sivkun/p/7518540.html)
