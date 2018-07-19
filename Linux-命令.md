@@ -50,9 +50,32 @@ find / -name "hello.c" 查找hello.c文件
 #### 文本查找 grep
 grep match_patten file // 默认访问匹配行
 常用参数
--o 只输出匹配的文本行 VS -v 只输出没有匹配的文本行
--c 统计文件中包含文本的次数
+- -o 只输出匹配的文本行 VS -v 只输出没有匹配的文本行
+- -c 统计文件中包含文本的次数
+```
 grep -c “text” filename
--n 打印匹配的行号
--i 搜索时忽略大
+```
+- -n 打印匹配的行号
+- -i 搜索时忽略大小写
+- -l 只打印文件名
+```
+grep "class" . -R -n # 在多级目录中对文本递归搜索(程序员搜代码的最爱）
+cat LOG.* | tr a-z A-Z | grep "FROM " | grep "WHERE" > b #将日志中的所有带where条件的sql查找查找出来
+```
+#### 文本替换 sed
+```
+sed [options] 'command' file(s)
+```
+- 首处替换
+sed 's/text/replace_text/' file   //替换每一行的第一处匹配的text
+- 全局替换
+sed 's/text/replace_text/g' file
+- 默认替换后，输出替换后的内容，如果需要直接替换原文件,使用-i:
+
+sed -i 's/text/repalce_text/g' file
+- 移除空白行
+sed '/^$/d' file
+sed 's/book/books/' file #替换文本中的字符串：
+sed 's/book/books/g' file
+sed '/^$/d' file #删除空白行
 
