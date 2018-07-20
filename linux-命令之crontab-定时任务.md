@@ -9,3 +9,20 @@
 - 第4列月1～12
 - 第5列星期0～7（0和7表示星期天）
 - 第6列要运行的命令
+![图](https://github.com/nieyamei/php-interview/blob/master/1.png)
+
+### 实例
+```
+* * * * * echo "hello" #每1分钟执行hello
+3,15 * * * * myCommand #每小时第三分钟和第五分钟执行
+3,15 8-11 * * * myCommand# 在上午8点到11点的第3和第15分钟执行
+3,15 8-11 */2  *  * myCommand #每隔两天的上午8点到11点的第3和第15分钟执行
+30 21 * * * /etc/init.d/smb restart #每晚的21:30重启smb
+0 23 * * 6 /etc/init.d/smb restart #每星期六的晚上11 : 00 pm重启smb
+```
+#### 注意事项
+新创建的cron job，不会马上执行，至少要过2分钟才执行。如果重启cron则马上执行。
+当crontab失效时，可以尝试/etc/init.d/crond restart解决问题。或者查看日志看某个job有没有执行/报错tail -f /var/log/cron。
+```
+$service cron restart
+```
