@@ -1,4 +1,4 @@
-### 1. 简述myisam和innodb的区别 
+### 1. 简述myisam和innodb的区别  特性 区别 用途
 ```
   innodb支持事务,外键和行级锁  适合执行大量的INSERT或UPDATE 不保存表的具体行数
   myisam不支持                适合执行大量的SELECT         保存表的具体行数
